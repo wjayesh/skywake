@@ -1,0 +1,144 @@
+0 -9999 -9999 0 .build/holdout/Moira150-Hey Scott.wav
+1 -9999 -9999 0 .build/holdout/Moira150-Hey Scott.wav
+2 224 -9999 0 .build/holdout/Moira150-Hey Scott.wav
+0 443 443 0 .build/holdout/Moira150-Hey Sky.wav
+1 338 338 0 .build/holdout/Moira150-Hey Sky.wav
+2 233 233 0 .build/holdout/Moira150-Hey Sky.wav
+0 119 119 0 .build/holdout/Moira150-Hey Skydive.wav
+1 15 15 0 .build/holdout/Moira150-Hey Skydive.wav
+2 -9999 -89 0 .build/holdout/Moira150-Hey Skydive.wav
+0 -9999 -9999 0 .build/holdout/Moira150-Hey Skype.wav
+1 368 368 0 .build/holdout/Moira150-Hey Skype.wav
+2 -9999 -9999 0 .build/holdout/Moira150-Hey Skype.wav
+0 -9999 -9999 0 .build/holdout/Moira150-hey guys.wav
+1 -9999 -9999 0 .build/holdout/Moira150-hey guys.wav
+2 -9999 -9999 0 .build/holdout/Moira150-hey guys.wav
+0 -9999 -9999 0 .build/holdout/Moira150-the sky is clear.wav
+1 -9999 -9999 0 .build/holdout/Moira150-the sky is clear.wav
+2 -9999 -9999 0 .build/holdout/Moira150-the sky is clear.wav
+0 -9999 -9999 0 .build/holdout/Moira220-Hey Scott.wav
+1 -9999 -9999 0 .build/holdout/Moira220-Hey Scott.wav
+2 -9999 -9999 0 .build/holdout/Moira220-Hey Scott.wav
+0 339 339 0 .build/holdout/Moira220-Hey Sky.wav
+1 554 554 0 .build/holdout/Moira220-Hey Sky.wav
+2 -9999 449 0 .build/holdout/Moira220-Hey Sky.wav
+0 101 101 0 .build/holdout/Moira220-Hey Skydive.wav
+1 317 317 0 .build/holdout/Moira220-Hey Skydive.wav
+2 -9999 212 0 .build/holdout/Moira220-Hey Skydive.wav
+0 -9999 -9999 0 .build/holdout/Moira220-Hey Skype.wav
+1 256 -9999 0 .build/holdout/Moira220-Hey Skype.wav
+2 -9999 -9999 0 .build/holdout/Moira220-Hey Skype.wav
+0 -9999 -9999 0 .build/holdout/Moira220-hey guys.wav
+1 -9999 -9999 0 .build/holdout/Moira220-hey guys.wav
+2 -9999 -9999 0 .build/holdout/Moira220-hey guys.wav
+0 -9999 -9999 0 .build/holdout/Moira220-the sky is clear.wav
+1 -9999 -9999 0 .build/holdout/Moira220-the sky is clear.wav
+2 -9999 -9999 0 .build/holdout/Moira220-the sky is clear.wav
+0 -9999 -9999 0 .build/holdout/Rocko150-Hey Scott.wav
+1 -9999 -9999 0 .build/holdout/Rocko150-Hey Scott.wav
+2 -9999 -9999 0 .build/holdout/Rocko150-Hey Scott.wav
+0 -9999 -9999 0 .build/holdout/Rocko150-Hey Sky.wav
+1 374 374 0 .build/holdout/Rocko150-Hey Sky.wav
+2 -9999 -9999 0 .build/holdout/Rocko150-Hey Sky.wav
+0 -9999 -9999 0 .build/holdout/Rocko150-Hey Skydive.wav
+1 -9999 -9999 0 .build/holdout/Rocko150-Hey Skydive.wav
+2 -9999 -9999 0 .build/holdout/Rocko150-Hey Skydive.wav
+0 -9999 -9999 0 .build/holdout/Rocko150-Hey Skype.wav
+1 -9999 -9999 0 .build/holdout/Rocko150-Hey Skype.wav
+2 -9999 -9999 0 .build/holdout/Rocko150-Hey Skype.wav
+0 -9999 -9999 0 .build/holdout/Rocko150-hey guys.wav
+1 -9999 -9999 0 .build/holdout/Rocko150-hey guys.wav
+2 -9999 -9999 0 .build/holdout/Rocko150-hey guys.wav
+0 -9999 -9999 0 .build/holdout/Rocko150-the sky is clear.wav
+1 -9999 -9999 0 .build/holdout/Rocko150-the sky is clear.wav
+2 -9999 -9999 0 .build/holdout/Rocko150-the sky is clear.wav
+0 -9999 -9999 0 .build/holdout/Rocko220-Hey Scott.wav
+1 -9999 -9999 0 .build/holdout/Rocko220-Hey Scott.wav
+2 -9999 -9999 0 .build/holdout/Rocko220-Hey Scott.wav
+0 -9999 -9999 0 .build/holdout/Rocko220-Hey Sky.wav
+1 -9999 -9999 0 .build/holdout/Rocko220-Hey Sky.wav
+2 -9999 -9999 0 .build/holdout/Rocko220-Hey Sky.wav
+0 -9999 -9999 0 .build/holdout/Rocko220-Hey Skydive.wav
+1 -9999 -9999 0 .build/holdout/Rocko220-Hey Skydive.wav
+2 -9999 -9999 0 .build/holdout/Rocko220-Hey Skydive.wav
+0 -9999 -9999 0 .build/holdout/Rocko220-Hey Skype.wav
+1 -9999 -9999 0 .build/holdout/Rocko220-Hey Skype.wav
+2 -9999 -9999 0 .build/holdout/Rocko220-Hey Skype.wav
+0 -9999 -9999 0 .build/holdout/Rocko220-hey guys.wav
+1 -9999 -9999 0 .build/holdout/Rocko220-hey guys.wav
+2 -9999 -9999 0 .build/holdout/Rocko220-hey guys.wav
+0 -9999 -9999 0 .build/holdout/Rocko220-the sky is clear.wav
+1 -9999 -9999 0 .build/holdout/Rocko220-the sky is clear.wav
+2 -9999 -9999 0 .build/holdout/Rocko220-the sky is clear.wav
+0 -9999 -9999 0 .build/holdout/Sandy150-Hey Scott.wav
+1 -9999 -9999 0 .build/holdout/Sandy150-Hey Scott.wav
+2 -9999 -9999 0 .build/holdout/Sandy150-Hey Scott.wav
+0 477 477 0 .build/holdout/Sandy150-Hey Sky.wav
+1 -9999 -9999 0 .build/holdout/Sandy150-Hey Sky.wav
+2 -9999 -9999 0 .build/holdout/Sandy150-Hey Sky.wav
+0 -9999 -9999 0 .build/holdout/Sandy150-Hey Skydive.wav
+1 -9999 -9999 0 .build/holdout/Sandy150-Hey Skydive.wav
+2 -9999 -9999 0 .build/holdout/Sandy150-Hey Skydive.wav
+0 -9999 -9999 0 .build/holdout/Sandy150-Hey Skype.wav
+1 -9999 273 0 .build/holdout/Sandy150-Hey Skype.wav
+2 -9999 -9999 0 .build/holdout/Sandy150-Hey Skype.wav
+0 -9999 -9999 0 .build/holdout/Sandy150-hey guys.wav
+1 -9999 -9999 0 .build/holdout/Sandy150-hey guys.wav
+2 -9999 -9999 0 .build/holdout/Sandy150-hey guys.wav
+0 -9999 -9999 0 .build/holdout/Sandy150-the sky is clear.wav
+1 -9999 -9999 0 .build/holdout/Sandy150-the sky is clear.wav
+2 -9999 -9999 0 .build/holdout/Sandy150-the sky is clear.wav
+0 -9999 -9999 0 .build/holdout/Sandy220-Hey Scott.wav
+1 -9999 -9999 0 .build/holdout/Sandy220-Hey Scott.wav
+2 -9999 540 0 .build/holdout/Sandy220-Hey Scott.wav
+0 348 668 0 .build/holdout/Sandy220-Hey Sky.wav
+1 -9999 -9999 0 .build/holdout/Sandy220-Hey Sky.wav
+2 -9999 459 0 .build/holdout/Sandy220-Hey Sky.wav
+0 97 97 0 .build/holdout/Sandy220-Hey Skydive.wav
+1 -9999 -9999 0 .build/holdout/Sandy220-Hey Skydive.wav
+2 -9999 208 0 .build/holdout/Sandy220-Hey Skydive.wav
+0 283 -9999 0 .build/holdout/Sandy220-Hey Skype.wav
+1 -9999 -9999 0 .build/holdout/Sandy220-Hey Skype.wav
+2 -9999 -9999 0 .build/holdout/Sandy220-Hey Skype.wav
+0 -9999 -9999 0 .build/holdout/Sandy220-hey guys.wav
+1 -9999 -9999 0 .build/holdout/Sandy220-hey guys.wav
+2 -9999 -9999 0 .build/holdout/Sandy220-hey guys.wav
+0 -9999 -9999 0 .build/holdout/Sandy220-the sky is clear.wav
+1 -9999 -9999 0 .build/holdout/Sandy220-the sky is clear.wav
+2 -9999 -9999 0 .build/holdout/Sandy220-the sky is clear.wav
+0 -9999 -9999 0 .build/holdout/Tara150-Hey Scott.wav
+1 -9999 -9999 0 .build/holdout/Tara150-Hey Scott.wav
+2 -9999 -9999 0 .build/holdout/Tara150-Hey Scott.wav
+0 574 574 0 .build/holdout/Tara150-Hey Sky.wav
+1 470 790 0 .build/holdout/Tara150-Hey Sky.wav
+2 -9999 365 0 .build/holdout/Tara150-Hey Sky.wav
+0 18 338 0 .build/holdout/Tara150-Hey Skydive.wav
+1 233 233 0 .build/holdout/Tara150-Hey Skydive.wav
+2 -9999 -9999 0 .build/holdout/Tara150-Hey Skydive.wav
+0 286 -9999 0 .build/holdout/Tara150-Hey Skype.wav
+1 -9999 -9999 0 .build/holdout/Tara150-Hey Skype.wav
+2 -9999 -9999 0 .build/holdout/Tara150-Hey Skype.wav
+0 -9999 -9999 0 .build/holdout/Tara150-hey guys.wav
+1 -9999 -9999 0 .build/holdout/Tara150-hey guys.wav
+2 -9999 -9999 0 .build/holdout/Tara150-hey guys.wav
+0 -9999 -9999 0 .build/holdout/Tara150-the sky is clear.wav
+1 -9999 -9999 0 .build/holdout/Tara150-the sky is clear.wav
+2 -9999 -9999 0 .build/holdout/Tara150-the sky is clear.wav
+0 -9999 -9999 0 .build/holdout/Tara220-Hey Scott.wav
+1 266 -9999 0 .build/holdout/Tara220-Hey Scott.wav
+2 -9999 -9999 0 .build/holdout/Tara220-Hey Scott.wav
+0 394 394 0 .build/holdout/Tara220-Hey Sky.wav
+1 289 609 0 .build/holdout/Tara220-Hey Sky.wav
+2 -9999 504 0 .build/holdout/Tara220-Hey Sky.wav
+0 215 215 0 .build/holdout/Tara220-Hey Skydive.wav
+1 110 430 0 .build/holdout/Tara220-Hey Skydive.wav
+2 -9999 326 0 .build/holdout/Tara220-Hey Skydive.wav
+0 -9999 -9999 0 .build/holdout/Tara220-Hey Skype.wav
+1 313 313 0 .build/holdout/Tara220-Hey Skype.wav
+2 -9999 -9999 0 .build/holdout/Tara220-Hey Skype.wav
+0 -9999 -9999 0 .build/holdout/Tara220-hey guys.wav
+1 -9999 -9999 0 .build/holdout/Tara220-hey guys.wav
+2 -9999 -9999 0 .build/holdout/Tara220-hey guys.wav
+0 -9999 -9999 0 .build/holdout/Tara220-the sky is clear.wav
+1 -9999 -9999 0 .build/holdout/Tara220-the sky is clear.wav
+2 -9999 -9999 0 .build/holdout/Tara220-the sky is clear.wav

@@ -1,0 +1,288 @@
+0 -9999 -9999 0 .build/speech/Daniel-Hey Kai.wav
+1 -9999 -9999 0 .build/speech/Daniel-Hey Kai.wav
+2 -9999 -9999 0 .build/speech/Daniel-Hey Kai.wav
+0 -9999 -9999 0 .build/speech/Daniel-Hey Scott.wav
+1 -9999 -9999 0 .build/speech/Daniel-Hey Scott.wav
+2 -9999 -9999 0 .build/speech/Daniel-Hey Scott.wav
+0 -9999 -9999 0 .build/speech/Daniel-Hey Siri.wav
+1 -9999 -9999 0 .build/speech/Daniel-Hey Siri.wav
+2 -9999 -9999 0 .build/speech/Daniel-Hey Siri.wav
+0 210 210 0 .build/speech/Daniel-Hey Sky.wav
+1 426 426 0 .build/speech/Daniel-Hey Sky.wav
+2 -9999 641 0 .build/speech/Daniel-Hey Sky.wav
+0 45 365 0 .build/speech/Daniel-Hey Skydive.wav
+1 -9999 -9999 0 .build/speech/Daniel-Hey Skydive.wav
+2 -9999 156 0 .build/speech/Daniel-Hey Skydive.wav
+0 380 -9999 0 .build/speech/Daniel-Hey Skype.wav
+1 596 -9999 0 .build/speech/Daniel-Hey Skype.wav
+2 -9999 -9999 0 .build/speech/Daniel-Hey Skype.wav
+0 -9999 -9999 0 .build/speech/Daniel-Hey guys.wav
+1 -9999 -9999 0 .build/speech/Daniel-Hey guys.wav
+2 -9999 -9999 0 .build/speech/Daniel-Hey guys.wav
+0 218 538 0 .build/speech/Daniel-Hi Sky.wav
+1 433 433 0 .build/speech/Daniel-Hi Sky.wav
+2 -9999 648 0 .build/speech/Daniel-Hi Sky.wav
+0 -9999 -9999 0 .build/speech/Daniel-open my messages.wav
+1 -9999 -9999 0 .build/speech/Daniel-open my messages.wav
+2 -9999 -9999 0 .build/speech/Daniel-open my messages.wav
+0 -9999 -9999 0 .build/speech/Daniel-thanks guys.wav
+1 -9999 -9999 0 .build/speech/Daniel-thanks guys.wav
+2 -9999 -9999 0 .build/speech/Daniel-thanks guys.wav
+0 -9999 -9999 0 .build/speech/Daniel-the sky is blue.wav
+1 -9999 -9999 0 .build/speech/Daniel-the sky is blue.wav
+2 -9999 -9999 0 .build/speech/Daniel-the sky is blue.wav
+0 -9999 -9999 0 .build/speech/Daniel-this guy.wav
+1 -9999 -9999 0 .build/speech/Daniel-this guy.wav
+2 -9999 -9999 0 .build/speech/Daniel-this guy.wav
+0 -9999 -9999 0 .build/speech/Eddy-Hey Kai.wav
+1 -9999 -9999 0 .build/speech/Eddy-Hey Kai.wav
+2 -9999 -9999 0 .build/speech/Eddy-Hey Kai.wav
+0 -9999 -9999 0 .build/speech/Eddy-Hey Scott.wav
+1 -9999 -9999 0 .build/speech/Eddy-Hey Scott.wav
+2 -9999 -9999 0 .build/speech/Eddy-Hey Scott.wav
+0 -9999 -9999 0 .build/speech/Eddy-Hey Siri.wav
+1 -9999 -9999 0 .build/speech/Eddy-Hey Siri.wav
+2 -9999 -9999 0 .build/speech/Eddy-Hey Siri.wav
+0 566 566 0 .build/speech/Eddy-Hey Sky.wav
+1 462 462 0 .build/speech/Eddy-Hey Sky.wav
+2 -9999 677 0 .build/speech/Eddy-Hey Sky.wav
+0 -52 267 0 .build/speech/Eddy-Hey Skydive.wav
+1 163 163 0 .build/speech/Eddy-Hey Skydive.wav
+2 -9999 58 0 .build/speech/Eddy-Hey Skydive.wav
+0 167 -9999 0 .build/speech/Eddy-Hey Skype.wav
+1 383 383 0 .build/speech/Eddy-Hey Skype.wav
+2 -9999 -9999 0 .build/speech/Eddy-Hey Skype.wav
+0 -9999 -9999 0 .build/speech/Eddy-Hey guys.wav
+1 -9999 -9999 0 .build/speech/Eddy-Hey guys.wav
+2 -9999 -9999 0 .build/speech/Eddy-Hey guys.wav
+0 -9999 -9999 0 .build/speech/Eddy-Hi Sky.wav
+1 -9999 -9999 0 .build/speech/Eddy-Hi Sky.wav
+2 -9999 -9999 0 .build/speech/Eddy-Hi Sky.wav
+0 -9999 -9999 0 .build/speech/Eddy-open my messages.wav
+1 -9999 -9999 0 .build/speech/Eddy-open my messages.wav
+2 -9999 -9999 0 .build/speech/Eddy-open my messages.wav
+0 -9999 -9999 0 .build/speech/Eddy-thanks guys.wav
+1 -9999 -9999 0 .build/speech/Eddy-thanks guys.wav
+2 -9999 -9999 0 .build/speech/Eddy-thanks guys.wav
+0 -9999 -9999 0 .build/speech/Eddy-the sky is blue.wav
+1 -9999 -9999 0 .build/speech/Eddy-the sky is blue.wav
+2 -9999 -9999 0 .build/speech/Eddy-the sky is blue.wav
+0 -9999 -9999 0 .build/speech/Eddy-this guy.wav
+1 -9999 -9999 0 .build/speech/Eddy-this guy.wav
+2 -9999 -9999 0 .build/speech/Eddy-this guy.wav
+0 -9999 -9999 0 .build/speech/Flo-Hey Kai.wav
+1 -9999 -9999 0 .build/speech/Flo-Hey Kai.wav
+2 -9999 -9999 0 .build/speech/Flo-Hey Kai.wav
+0 177 -9999 0 .build/speech/Flo-Hey Scott.wav
+1 393 393 0 .build/speech/Flo-Hey Scott.wav
+2 -9999 -9999 0 .build/speech/Flo-Hey Scott.wav
+0 -9999 -9999 0 .build/speech/Flo-Hey Siri.wav
+1 -9999 -9999 0 .build/speech/Flo-Hey Siri.wav
+2 -9999 -9999 0 .build/speech/Flo-Hey Siri.wav
+0 247 567 0 .build/speech/Flo-Hey Sky.wav
+1 463 463 0 .build/speech/Flo-Hey Sky.wav
+2 -9999 678 0 .build/speech/Flo-Hey Sky.wav
+0 -51 -51 0 .build/speech/Flo-Hey Skydive.wav
+1 163 163 0 .build/speech/Flo-Hey Skydive.wav
+2 -9999 59 0 .build/speech/Flo-Hey Skydive.wav
+0 173 -9999 0 .build/speech/Flo-Hey Skype.wav
+1 389 389 0 .build/speech/Flo-Hey Skype.wav
+2 -9999 -9999 0 .build/speech/Flo-Hey Skype.wav
+0 -9999 -9999 0 .build/speech/Flo-Hey guys.wav
+1 -9999 -9999 0 .build/speech/Flo-Hey guys.wav
+2 -9999 -9999 0 .build/speech/Flo-Hey guys.wav
+0 -9999 -9999 0 .build/speech/Flo-Hi Sky.wav
+1 -9999 -9999 0 .build/speech/Flo-Hi Sky.wav
+2 -9999 -9999 0 .build/speech/Flo-Hi Sky.wav
+0 -9999 -9999 0 .build/speech/Flo-open my messages.wav
+1 -9999 -9999 0 .build/speech/Flo-open my messages.wav
+2 -9999 -9999 0 .build/speech/Flo-open my messages.wav
+0 -9999 -9999 0 .build/speech/Flo-thanks guys.wav
+1 -9999 -9999 0 .build/speech/Flo-thanks guys.wav
+2 -9999 -9999 0 .build/speech/Flo-thanks guys.wav
+0 -9999 -9999 0 .build/speech/Flo-the sky is blue.wav
+1 -9999 -9999 0 .build/speech/Flo-the sky is blue.wav
+2 -9999 -9999 0 .build/speech/Flo-the sky is blue.wav
+0 -9999 -9999 0 .build/speech/Flo-this guy.wav
+1 -9999 -9999 0 .build/speech/Flo-this guy.wav
+2 -9999 -9999 0 .build/speech/Flo-this guy.wav
+0 -9999 -9999 0 .build/speech/Karen-Hey Kai.wav
+1 -9999 -9999 0 .build/speech/Karen-Hey Kai.wav
+2 -9999 -9999 0 .build/speech/Karen-Hey Kai.wav
+0 -9999 -9999 0 .build/speech/Karen-Hey Scott.wav
+1 -9999 -9999 0 .build/speech/Karen-Hey Scott.wav
+2 -9999 -9999 0 .build/speech/Karen-Hey Scott.wav
+0 -9999 -9999 0 .build/speech/Karen-Hey Siri.wav
+1 -9999 -9999 0 .build/speech/Karen-Hey Siri.wav
+2 -9999 -9999 0 .build/speech/Karen-Hey Siri.wav
+0 515 515 0 .build/speech/Karen-Hey Sky.wav
+1 410 730 0 .build/speech/Karen-Hey Sky.wav
+2 -9999 626 0 .build/speech/Karen-Hey Sky.wav
+0 62 382 0 .build/speech/Karen-Hey Skydive.wav
+1 -42 277 0 .build/speech/Karen-Hey Skydive.wav
+2 -9999 173 0 .build/speech/Karen-Hey Skydive.wav
+0 133 133 0 .build/speech/Karen-Hey Skype.wav
+1 348 348 0 .build/speech/Karen-Hey Skype.wav
+2 -9999 -9999 0 .build/speech/Karen-Hey Skype.wav
+0 -9999 -9999 0 .build/speech/Karen-Hey guys.wav
+1 -9999 -9999 0 .build/speech/Karen-Hey guys.wav
+2 -9999 -9999 0 .build/speech/Karen-Hey guys.wav
+0 465 465 0 .build/speech/Karen-Hi Sky.wav
+1 -9999 -9999 0 .build/speech/Karen-Hi Sky.wav
+2 -9999 -9999 0 .build/speech/Karen-Hi Sky.wav
+0 -9999 -9999 0 .build/speech/Karen-open my messages.wav
+1 -9999 -9999 0 .build/speech/Karen-open my messages.wav
+2 -9999 -9999 0 .build/speech/Karen-open my messages.wav
+0 -9999 -9999 0 .build/speech/Karen-thanks guys.wav
+1 -9999 -9999 0 .build/speech/Karen-thanks guys.wav
+2 -9999 -9999 0 .build/speech/Karen-thanks guys.wav
+0 -9999 -9999 0 .build/speech/Karen-the sky is blue.wav
+1 -9999 -9999 0 .build/speech/Karen-the sky is blue.wav
+2 -9999 -9999 0 .build/speech/Karen-the sky is blue.wav
+0 -9999 -9999 0 .build/speech/Karen-this guy.wav
+1 -9999 -9999 0 .build/speech/Karen-this guy.wav
+2 -9999 -9999 0 .build/speech/Karen-this guy.wav
+0 -9999 -9999 0 .build/speech/Reed-Hey Kai.wav
+1 -9999 -9999 0 .build/speech/Reed-Hey Kai.wav
+2 -9999 -9999 0 .build/speech/Reed-Hey Kai.wav
+0 176 496 0 .build/speech/Reed-Hey Scott.wav
+1 392 -9999 0 .build/speech/Reed-Hey Scott.wav
+2 -9999 -9999 0 .build/speech/Reed-Hey Scott.wav
+0 -9999 -9999 0 .build/speech/Reed-Hey Siri.wav
+1 -9999 -9999 0 .build/speech/Reed-Hey Siri.wav
+2 -9999 -9999 0 .build/speech/Reed-Hey Siri.wav
+0 566 566 0 .build/speech/Reed-Hey Sky.wav
+1 461 461 0 .build/speech/Reed-Hey Sky.wav
+2 -9999 677 0 .build/speech/Reed-Hey Sky.wav
+0 -52 267 0 .build/speech/Reed-Hey Skydive.wav
+1 163 163 0 .build/speech/Reed-Hey Skydive.wav
+2 -9999 58 0 .build/speech/Reed-Hey Skydive.wav
+0 167 -9999 0 .build/speech/Reed-Hey Skype.wav
+1 383 383 0 .build/speech/Reed-Hey Skype.wav
+2 -9999 -9999 0 .build/speech/Reed-Hey Skype.wav
+0 -9999 -9999 0 .build/speech/Reed-Hey guys.wav
+1 -9999 -9999 0 .build/speech/Reed-Hey guys.wav
+2 -9999 -9999 0 .build/speech/Reed-Hey guys.wav
+0 -9999 -9999 0 .build/speech/Reed-Hi Sky.wav
+1 -9999 -9999 0 .build/speech/Reed-Hi Sky.wav
+2 -9999 -9999 0 .build/speech/Reed-Hi Sky.wav
+0 -9999 -9999 0 .build/speech/Reed-open my messages.wav
+1 -9999 -9999 0 .build/speech/Reed-open my messages.wav
+2 -9999 -9999 0 .build/speech/Reed-open my messages.wav
+0 -9999 -9999 0 .build/speech/Reed-thanks guys.wav
+1 -9999 -9999 0 .build/speech/Reed-thanks guys.wav
+2 -9999 -9999 0 .build/speech/Reed-thanks guys.wav
+0 -9999 -9999 0 .build/speech/Reed-the sky is blue.wav
+1 -9999 -9999 0 .build/speech/Reed-the sky is blue.wav
+2 -9999 -9999 0 .build/speech/Reed-the sky is blue.wav
+0 -9999 -9999 0 .build/speech/Reed-this guy.wav
+1 -9999 -9999 0 .build/speech/Reed-this guy.wav
+2 -9999 -9999 0 .build/speech/Reed-this guy.wav
+0 -9999 -9999 0 .build/speech/Rishi-Hey Kai.wav
+1 -9999 -9999 0 .build/speech/Rishi-Hey Kai.wav
+2 -9999 -9999 0 .build/speech/Rishi-Hey Kai.wav
+0 -9999 -9999 0 .build/speech/Rishi-Hey Scott.wav
+1 -9999 -9999 0 .build/speech/Rishi-Hey Scott.wav
+2 -9999 -9999 0 .build/speech/Rishi-Hey Scott.wav
+0 -9999 -9999 0 .build/speech/Rishi-Hey Siri.wav
+1 -9999 -9999 0 .build/speech/Rishi-Hey Siri.wav
+2 -9999 -9999 0 .build/speech/Rishi-Hey Siri.wav
+0 264 584 0 .build/speech/Rishi-Hey Sky.wav
+1 -9999 -9999 0 .build/speech/Rishi-Hey Sky.wav
+2 -9999 695 0 .build/speech/Rishi-Hey Sky.wav
+0 65 65 0 .build/speech/Rishi-Hey Skydive.wav
+1 281 281 0 .build/speech/Rishi-Hey Skydive.wav
+2 -9999 176 0 .build/speech/Rishi-Hey Skydive.wav
+0 276 -9999 0 .build/speech/Rishi-Hey Skype.wav
+1 -9999 -9999 0 .build/speech/Rishi-Hey Skype.wav
+2 -9999 387 0 .build/speech/Rishi-Hey Skype.wav
+0 -9999 -9999 0 .build/speech/Rishi-Hey guys.wav
+1 -9999 -9999 0 .build/speech/Rishi-Hey guys.wav
+2 -9999 -9999 0 .build/speech/Rishi-Hey guys.wav
+0 544 -9999 0 .build/speech/Rishi-Hi Sky.wav
+1 -9999 -9999 0 .build/speech/Rishi-Hi Sky.wav
+2 -9999 -9999 0 .build/speech/Rishi-Hi Sky.wav
+0 -9999 -9999 0 .build/speech/Rishi-open my messages.wav
+1 -9999 -9999 0 .build/speech/Rishi-open my messages.wav
+2 -9999 -9999 0 .build/speech/Rishi-open my messages.wav
+0 -9999 -9999 0 .build/speech/Rishi-thanks guys.wav
+1 -9999 -9999 0 .build/speech/Rishi-thanks guys.wav
+2 -9999 -9999 0 .build/speech/Rishi-thanks guys.wav
+0 -9999 -9999 0 .build/speech/Rishi-the sky is blue.wav
+1 -9999 -9999 0 .build/speech/Rishi-the sky is blue.wav
+2 -9999 -9999 0 .build/speech/Rishi-the sky is blue.wav
+0 -9999 -9999 0 .build/speech/Rishi-this guy.wav
+1 -9999 -9999 0 .build/speech/Rishi-this guy.wav
+2 -9999 -9999 0 .build/speech/Rishi-this guy.wav
+0 -9999 -9999 0 .build/speech/Samantha-Hey Kai.wav
+1 -9999 -9999 0 .build/speech/Samantha-Hey Kai.wav
+2 -9999 -9999 0 .build/speech/Samantha-Hey Kai.wav
+0 -9999 -9999 0 .build/speech/Samantha-Hey Scott.wav
+1 489 489 0 .build/speech/Samantha-Hey Scott.wav
+2 -9999 -9999 0 .build/speech/Samantha-Hey Scott.wav
+0 -9999 -9999 0 .build/speech/Samantha-Hey Siri.wav
+1 -9999 -9999 0 .build/speech/Samantha-Hey Siri.wav
+2 -9999 -9999 0 .build/speech/Samantha-Hey Siri.wav
+0 248 568 0 .build/speech/Samantha-Hey Sky.wav
+1 463 463 0 .build/speech/Samantha-Hey Sky.wav
+2 -9999 359 0 .build/speech/Samantha-Hey Sky.wav
+0 137 137 0 .build/speech/Samantha-Hey Skydive.wav
+1 353 353 0 .build/speech/Samantha-Hey Skydive.wav
+2 -9999 248 0 .build/speech/Samantha-Hey Skydive.wav
+0 312 -9999 0 .build/speech/Samantha-Hey Skype.wav
+1 527 527 0 .build/speech/Samantha-Hey Skype.wav
+2 -9999 422 0 .build/speech/Samantha-Hey Skype.wav
+0 -9999 -9999 0 .build/speech/Samantha-Hey guys.wav
+1 -9999 -9999 0 .build/speech/Samantha-Hey guys.wav
+2 -9999 -9999 0 .build/speech/Samantha-Hey guys.wav
+0 -9999 -9999 0 .build/speech/Samantha-Hi Sky.wav
+1 413 -9999 0 .build/speech/Samantha-Hi Sky.wav
+2 -9999 -9999 0 .build/speech/Samantha-Hi Sky.wav
+0 -9999 -9999 0 .build/speech/Samantha-open my messages.wav
+1 -9999 -9999 0 .build/speech/Samantha-open my messages.wav
+2 -9999 -9999 0 .build/speech/Samantha-open my messages.wav
+0 -9999 -9999 0 .build/speech/Samantha-thanks guys.wav
+1 -9999 -9999 0 .build/speech/Samantha-thanks guys.wav
+2 -9999 -9999 0 .build/speech/Samantha-thanks guys.wav
+0 -9999 -9999 0 .build/speech/Samantha-the sky is blue.wav
+1 -9999 -9999 0 .build/speech/Samantha-the sky is blue.wav
+2 -9999 -9999 0 .build/speech/Samantha-the sky is blue.wav
+0 -9999 -9999 0 .build/speech/Samantha-this guy.wav
+1 -9999 -9999 0 .build/speech/Samantha-this guy.wav
+2 -9999 -9999 0 .build/speech/Samantha-this guy.wav
+0 -9999 -9999 0 .build/speech/Shelley-Hey Kai.wav
+1 -9999 -9999 0 .build/speech/Shelley-Hey Kai.wav
+2 -9999 -9999 0 .build/speech/Shelley-Hey Kai.wav
+0 -9999 -9999 0 .build/speech/Shelley-Hey Scott.wav
+1 393 393 0 .build/speech/Shelley-Hey Scott.wav
+2 -9999 -9999 0 .build/speech/Shelley-Hey Scott.wav
+0 -9999 -9999 0 .build/speech/Shelley-Hey Siri.wav
+1 -9999 -9999 0 .build/speech/Shelley-Hey Siri.wav
+2 -9999 -9999 0 .build/speech/Shelley-Hey Siri.wav
+0 566 566 0 .build/speech/Shelley-Hey Sky.wav
+1 461 461 0 .build/speech/Shelley-Hey Sky.wav
+2 -9999 676 0 .build/speech/Shelley-Hey Sky.wav
+0 268 268 0 .build/speech/Shelley-Hey Skydive.wav
+1 163 163 0 .build/speech/Shelley-Hey Skydive.wav
+2 -9999 59 0 .build/speech/Shelley-Hey Skydive.wav
+0 173 -9999 0 .build/speech/Shelley-Hey Skype.wav
+1 389 389 0 .build/speech/Shelley-Hey Skype.wav
+2 -9999 -9999 0 .build/speech/Shelley-Hey Skype.wav
+0 -9999 -9999 0 .build/speech/Shelley-Hey guys.wav
+1 -9999 -9999 0 .build/speech/Shelley-Hey guys.wav
+2 -9999 -9999 0 .build/speech/Shelley-Hey guys.wav
+0 -9999 -9999 0 .build/speech/Shelley-Hi Sky.wav
+1 -9999 -9999 0 .build/speech/Shelley-Hi Sky.wav
+2 -9999 -9999 0 .build/speech/Shelley-Hi Sky.wav
+0 -9999 -9999 0 .build/speech/Shelley-open my messages.wav
+1 -9999 -9999 0 .build/speech/Shelley-open my messages.wav
+2 -9999 -9999 0 .build/speech/Shelley-open my messages.wav
+0 -9999 -9999 0 .build/speech/Shelley-thanks guys.wav
+1 -9999 -9999 0 .build/speech/Shelley-thanks guys.wav
+2 -9999 -9999 0 .build/speech/Shelley-thanks guys.wav
+0 -9999 -9999 0 .build/speech/Shelley-the sky is blue.wav
+1 -9999 -9999 0 .build/speech/Shelley-the sky is blue.wav
+2 -9999 -9999 0 .build/speech/Shelley-the sky is blue.wav
+0 -9999 -9999 0 .build/speech/Shelley-this guy.wav
+1 -9999 -9999 0 .build/speech/Shelley-this guy.wav
+2 -9999 -9999 0 .build/speech/Shelley-this guy.wav
