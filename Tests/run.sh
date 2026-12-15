@@ -6,6 +6,7 @@ clang++ -std=c++17 -fobjc-arc -ISources Tests/voice.mm -framework Cocoa -framewo
 .build/voice-test
 ./Tests/render.sh
 resources=.build/Skywake.app/Contents/Resources
+.build/rearm "$resources" ".build/speech/Samantha-Hey Sky.wav" ".build/speech/Samantha-Hey Skydive.wav"
 clips=()
 for phrase in 'Hey Sky' 'Hey Skydive' 'Hey Scott' 'Hey Skype'; do
   for voice in Daniel Karen Rishi Samantha; do clips+=(".build/speech/$voice-$phrase.wav"); done

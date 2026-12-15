@@ -54,6 +54,7 @@ flags=(-std=c++17 -O2 -mmacosx-version-min=14.2 -I../Sources -I. -Wl,-dead_strip
 libs=("$work"/lib/lib/*.a -framework Foundation -framework Accelerate -framework CoreML)
 clang++ "${flags[@]}" ../Tests/check.cpp "${libs[@]}" -o check
 clang++ "${flags[@]}" ../Tests/bench.cpp "${libs[@]}" -o bench
+clang++ "${flags[@]}" ../Tests/rearm.cpp "${libs[@]}" -o rearm
 clang++ "${flags[@]}" -fobjc-arc -Wall ../Sources/*.mm "${libs[@]}" \
   -framework Cocoa -framework ApplicationServices -framework AVFoundation -framework CoreMedia -framework CoreAudio \
   -framework IOKit -framework ServiceManagement -o "$app/Contents/MacOS/Skywake"

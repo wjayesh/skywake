@@ -75,8 +75,9 @@ static void askForAccessibility() {
     VoiceControl *_voice;
     NSSet<NSNumber *> *_observed;
     AudioObjectPropertyListenerBlock _inputChanged;
-    double _lastTrigger, _started;
-    BOOL _locked, _asleep, _inactive, _askedMic, _askedAccessibility;
+    double _lastTrigger, _started, _readySince;
+    NSTimer *_recovery;
+    BOOL _waitingForVoice, _locked, _asleep, _inactive, _askedMic, _askedAccessibility;
 }
 
 - (void)applicationDidFinishLaunching:(NSNotification *)note {
@@ -122,10 +123,16 @@ static void askForAccessibility() {
             ^(UInt32, const AudioObjectPropertyAddress *){ [self refresh]; });
     }
     [self refresh];
-    // Reconcile missed notifications, shared audio streams and stalled capture.
-    NSTimer *timer = [NSTimer timerWithTimeInterval:5 repeats:YES block:^(NSTimer *){ [self refresh]; }];
-    timer.tolerance = .5;
-    [NSRunLoop.mainRunLoop addTimer:timer forMode:NSRunLoopCommonModes];
+}
+
+// Core Audio can attribute voice to a shared service. In that case stopping
+// voice changes the Session menu without a process input notification.
+- (void)checkAgainAfter:(double)seconds {
+    if (_recovery.valid && _recovery.timeInterval == seconds) return;
+    [_recovery invalidate];
+    _recovery = [NSTimer timerWithTimeInterval:seconds repeats:YES block:^(NSTimer *){ [self refresh]; }];
+    _recovery.tolerance = seconds * .1;
+    [NSRunLoop.mainRunLoop addTimer:_recovery forMode:NSRunLoopCommonModes];
 }
 
 - (void)change:(NSNotification *)note {
@@ -144,6 +151,7 @@ static void askForAccessibility() {
     Listener *old = _listener;
     [old invalidate];
     _listener = nil;
+    _readySince = 0;
     if (old) dispatch_async(_sessions, ^{ [old stop]; });
 }
 
@@ -180,6 +188,14 @@ static void askForAccessibility() {
 }
 
 - (void)refresh {
+    // Check quickly during transitions only. Never reset the timer on a
+    // notification that leaves us in the same state.
+    [self updateListening];
+    [self checkAgainAfter:recoverySeconds(_waitingForVoice, _listener != nil, _listener.lastBuffer, now(), _started)];
+}
+
+- (void)updateListening {
+    _waitingForVoice = NO;
     if ([prefs() boolForKey:@"Paused"]) {
         [self observeInputs:[NSSet set]];
         return [self idle:@"Paused"];
@@ -209,6 +225,7 @@ static void askForAccessibility() {
     NSMutableSet *inputs = [NSMutableSet set];
     MicState state = [_voice readStateObserving:inputs];
     [self observeInputs:inputs];
+    _waitingForVoice = state != MicState::idle;
     switch (state) {
         case MicState::active: return [self idle:@"Skydive is listening • Wake word paused"];
         case MicState::unknown: return [self idle:@"Checking Skydive microphone…"];
@@ -218,8 +235,9 @@ static void askForAccessibility() {
     AVCaptureDevice *device = selectedMic(closed);
     if (!device) return [self idle:closed ? @"Open lid or choose an external mic" : @"Choose an available microphone"];
     if (_listener && ![_listener.device.uniqueID isEqualToString:device.uniqueID]) [self stop];
-    if (_listener && now() - MAX(_started, _listener.lastBuffer) > 8)
-        return [self idle:_listener.error ?: @"No audio • Retrying…"];
+    if (_listener && now() - MAX(_started, _listener.lastBuffer) > 3) {
+        [self stop];
+    }
     if (!_listener) {
         __weak App *weakSelf = self;
         _started = now();
@@ -227,15 +245,11 @@ static void askForAccessibility() {
             [weakSelf trigger:source detectedAt:timestamp];
         }];
         _listener = listener;
-        dispatch_async(_sessions, ^{
-            [listener start];
-            dispatch_after(dispatch_time(DISPATCH_TIME_NOW, 200*NSEC_PER_MSEC), dispatch_get_main_queue(), ^{
-                if (listener == self->_listener) [self refresh];
-            });
-        });
+        dispatch_async(_sessions, ^{ [listener start]; });
     }
     if (_listener.error) return [self show:_listener.error listening:NO];
     if (_listener.lastBuffer == 0) return [self show:@"Starting microphone…" listening:NO];
+    if (!_readySince) _readySince = now();
     [self show:[NSString stringWithFormat:@"Hey Sky or Hey Skydive  •  %@", device.localizedName]
         listening:YES];
 }
@@ -287,6 +301,9 @@ static void askForAccessibility() {
     [menu removeAllItems];
     [self item:@"Skywake" inMenu:menu action:NULL];
     [self item:_status ?: @"Starting…" inMenu:menu action:NULL];
+    if (_readySince) {
+        [self item:[NSString stringWithFormat:@"Listening for %.0f seconds", now()-_readySince] inMenu:menu action:NULL];
+    }
     if (_voice.result) [self item:[@"Last wake • " stringByAppendingString:_voice.result] inMenu:menu action:NULL];
     [menu addItem:NSMenuItem.separatorItem];
     if ([AVCaptureDevice authorizationStatusForMediaType:AVMediaTypeAudio] != AVAuthorizationStatusAuthorized)
@@ -355,6 +372,7 @@ static void askForAccessibility() {
 
 - (void)quit:(id)sender { [NSApp terminate:nil]; }
 - (void)applicationWillTerminate:(NSNotification *)note {
+    [_recovery invalidate];
     [self observeInputs:[NSSet set]];
     [self stop];
 }

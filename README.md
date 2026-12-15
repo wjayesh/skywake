@@ -29,7 +29,7 @@ The helper processes short microphone buffers locally and keeps preferences on d
                                         ↓
                        suspend until Skydive goes idle
 
-[WakeStream](Sources/WakeStream.hpp) retains up to 540 ms before the onset and checks the first 100 ms for soft speech. It catches up in the same stream and keeps decoding for about a second after sound subsides. [Listener](Sources/Listener.mm) clears that stream when capture stops while keeping the model warm. [Main](Sources/Main.mm) uses device and process notifications with a five-second recovery check. [VoiceControl](Sources/VoiceControl.mm) checks the target again and allows four seconds for confirmation. UI changes or shared audio services may delay rearming.
+[WakeStream](Sources/WakeStream.hpp) retains up to 540 ms before the onset and checks the first 100 ms for soft speech. It catches up in the same stream and keeps decoding for about a second after sound subsides. [Listener](Sources/Listener.mm) clears that stream when capture stops while keeping the model warm. [Main](Sources/Main.mm) uses device and process notifications. It checks every half second while waiting for voice to stop and every five seconds when armed. [VoiceControl](Sources/VoiceControl.mm) checks the target again and allows four seconds for confirmation. The waveform menu shows the time since capture became ready. UI changes or shared audio services may delay rearming.
 
 ## Verification
 

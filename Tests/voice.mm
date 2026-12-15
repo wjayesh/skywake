@@ -5,6 +5,11 @@
 
 int main() {
     @autoreleasepool {
+        assert(recoverySeconds(true,false,0,50,0) == .5);
+        assert(recoverySeconds(false,true,0,50,50) == .2);
+        assert(recoverySeconds(false,true,0,52,50) == 1);
+        assert(recoverySeconds(false,true,51,51,50) == 5);
+        assert(recoverySeconds(false,false,0,51,50) == 5);
         const Activation wake{100};
         assert(wake.eligible(100.4,100.3,true,false,true,true,true,MicState::idle));
         assert(!wake.eligible(102,102,true,false,true,true,true,MicState::idle));
