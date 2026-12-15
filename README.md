@@ -1,6 +1,6 @@
-# Skywake
+# Skywake — “Hey Sky” wake word for ChatGPT Skydive on macOS
 
-Say **“Hey Sky”** or **“Hey Skydive”** to start Skydive voice on your Mac. Both phrases work with the same local detector. Wait for the microphone indicator, then ask your question.
+Say **“Hey Sky”** or **“Hey Skydive”** to start a hands-free voice session with ChatGPT Skydive on your Mac. Skywake listens for both wake words locally using sherpa-onnx. Once Skydive’s microphone turns on, ask your question.
 
 Skywake is an unofficial menu bar app for **Apple silicon, macOS 14.2 or newer and English Skydive controls**. For spoken answers, pair it with [Skyvoice](https://github.com/wjayesh/skyvoice). Each app works independently.
 
