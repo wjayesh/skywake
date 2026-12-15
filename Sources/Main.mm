@@ -158,6 +158,7 @@ static void askForAccessibility() {
 - (void)show:(NSString *)text listening:(BOOL)live {
     if ([_status isEqualToString:text]) return;
     _status = text;
+    if (getenv("SKYWAKE_STATUS")) fprintf(stderr, "%s\n", live ? "Listening" : text.UTF8String);
     _icon.button.toolTip = [@"Skywake • " stringByAppendingString:text];
     _icon.button.image = [NSImage imageWithSystemSymbolName:live ? @"waveform.circle.fill" : @"waveform.circle"
                                   accessibilityDescription:_icon.button.toolTip];
