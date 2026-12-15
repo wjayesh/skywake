@@ -15,11 +15,14 @@ inline constexpr char alternatives[] =
 struct Tuning {
     const char *name;
     float score, threshold;
+    bool filterRoom = false;
+    int trailingBlanks = 2;
 };
 inline constexpr Tuning levels[] = {
     {"Balanced", 1.2f, .12f},
     {"More sensitive", 1.45f, .07f},
-    {"Fewer false triggers", .8f, .29f}
+    {"Fewer false triggers", .8f, .29f},
+    {"Room", 1.9f, .04f, true, 4}
 };
 
 // One detector per audio callback queue.
@@ -27,7 +30,9 @@ class Detector {
     const SherpaOnnxKeywordSpotter *model = nullptr;
     const SherpaOnnxOnlineStream *stream = nullptr;
 public:
-    explicit Detector(std::string dir, Tuning tuning = levels[0], int blanks = 2, bool full = true) {
+    const bool filterRoom;
+    explicit Detector(std::string dir, Tuning tuning = levels[0], int blanks = -1, bool full = true)
+        : filterRoom(tuning.filterRoom) {
         auto enc = dir + "/encoder.onnx", dec = dir + "/decoder.onnx";
         auto join = dir + "/joiner.onnx", tokens = dir + "/tokens.txt";
         SherpaOnnxKeywordSpotterConfig c{};
@@ -43,7 +48,7 @@ public:
         c.keywords_buf = tokensForWake.c_str();
         c.keywords_buf_size = (int)tokensForWake.size();
         c.max_active_paths = 4;
-        c.num_trailing_blanks = blanks;
+        c.num_trailing_blanks = blanks < 0 ? tuning.trailingBlanks : blanks;
         c.keywords_score = tuning.score;
         c.keywords_threshold = tuning.threshold;
         model = SherpaOnnxCreateKeywordSpotter(&c);

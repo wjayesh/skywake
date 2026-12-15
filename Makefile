@@ -10,3 +10,4 @@ chk:
 tst:
 	./Tests/run.sh
 	./Tests/holdout.sh
+	bash Tests/extra-voices.sh

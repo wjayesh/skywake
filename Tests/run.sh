@@ -14,3 +14,4 @@ done
 .build/bench "$resources" "${clips[@]}" | tee .build/cpu.txt
 .build/check "$resources" .build/speech/*.wav > .build/accuracy.txt
 python3 Tests/report.py
+.build/room "$resources" .build/speech/*.wav

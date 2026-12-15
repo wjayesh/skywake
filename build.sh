@@ -55,6 +55,7 @@ libs=("$work"/lib/lib/*.a -framework Foundation -framework Accelerate -framework
 clang++ "${flags[@]}" ../Tests/check.cpp "${libs[@]}" -o check
 clang++ "${flags[@]}" ../Tests/bench.cpp "${libs[@]}" -o bench
 clang++ "${flags[@]}" ../Tests/rearm.cpp "${libs[@]}" -o rearm
+clang++ "${flags[@]}" ../Tests/room.cpp "${libs[@]}" -o room
 clang++ "${flags[@]}" -fobjc-arc -Wall ../Sources/*.mm "${libs[@]}" \
   -framework Cocoa -framework ApplicationServices -framework AVFoundation -framework CoreMedia -framework CoreAudio \
   -framework IOKit -framework ServiceManagement -o "$app/Contents/MacOS/Skywake"

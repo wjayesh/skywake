@@ -160,7 +160,10 @@ static void askForAccessibility() {
     _status = text;
     if (getenv("SKYWAKE_STATUS")) fprintf(stderr, "%s\n", live ? "Listening" : text.UTF8String);
     _icon.button.toolTip = [@"Skywake • " stringByAppendingString:text];
-    _icon.button.image = [NSImage imageWithSystemSymbolName:live ? @"waveform.circle.fill" : @"waveform.circle"
+    NSString *symbol = live ? @"waveform.circle.fill" : @"waveform.circle";
+    if ([text hasPrefix:@"Skydive is listening"]) symbol = @"mic.fill";
+    if ([text isEqualToString:@"Checking Skydive voice…"]) symbol = @"ellipsis.circle";
+    _icon.button.image = [NSImage imageWithSystemSymbolName:symbol
                                   accessibilityDescription:_icon.button.toolTip];
 }
 
@@ -263,6 +266,7 @@ static void askForAccessibility() {
                              !unlockedConsole(), !source.error && source.device.connected,
                              AXIsProcessTrusted(), chatOpen(), [_voice readState])) return;
     _lastTrigger = now();
+    [self show:@"Checking Skydive voice…" listening:NO];
     __weak App *weakSelf = self;
     [_voice beginWhile:^BOOL{
         App *app = weakSelf;

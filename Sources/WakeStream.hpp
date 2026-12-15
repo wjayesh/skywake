@@ -14,10 +14,20 @@ class WakeStream {
     int used = 0, remaining = 0;
     uint64_t index = 0, onset = 0;
     float gain = 1, floorEnergy = 0;
+    // Single-pole high pass at roughly 200 Hz for desk rumble. Keep the
+    // filter across callbacks but never carry it into a new mic session.
+    float lastInput = 0, highPass = 0;
+    float condition(float sample) {
+        highPass = .925f * (highPass + sample - lastInput);
+        lastInput = sample;
+        return highPass;
+    }
     bool decode(const Frame &frame) {
-        if (gain == 1) return detector.feed(frame.data(), width);
+        // Measure the gate before boosting speech so quiet rooms stay idle.
+        float scale = detector.filterRoom ? 3.f : gain;
+        if (scale == 1) return detector.feed(frame.data(), width);
         Frame scaled;
-        for (int i=0; i<width; ++i) scaled[i] = std::clamp(frame[i]*gain, -1.f, 1.f);
+        for (int i=0; i<width; ++i) scaled[i] = std::clamp(frame[i]*scale, -1.f, 1.f);
         return detector.feed(scaled.data(), width);
     }
     bool process(const Frame &frame) {
@@ -56,7 +66,11 @@ public:
         while (count > 0) {
             auto &frame = ring[index%history];
             int n = std::min(width-used, count);
-            std::copy_n(samples,n,frame.begin()+used);
+            if (detector.filterRoom) {
+                for (int j = 0; j < n; ++j) frame[used+j] = condition(samples[j]);
+            } else {
+                std::copy_n(samples,n,frame.begin()+used);
+            }
             used += n;
             samples += n;
             count -= n;

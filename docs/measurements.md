@@ -28,3 +28,17 @@ On targets detected by both systems, median and p95 delay on separate voices ros
 ## Live checks still needed
 
 On a non-sensitive Mac, verify minimized and active Skydive, both phrases, stopping and rearming, lock and sleep, unplugged pinned input, permission loss and no repeated press. Compare matched idle, office speech and call periods with the same device and volume. Measure process CPU, wakeups, memory and energy, time to confirmed start, misses per phrase and accidental starts per hour. Keep private audio out of logs.
+
+## Room sensitivity
+
+Room filters low-frequency noise before measuring activity, boosts the filtered audio for the detector only, and waits for four trailing blanks. This setting does not change the system input volume. It can increase the delay before voice starts. Switch back to More sensitive in the waveform menu to restore the previous detector settings.
+
+The room replay normalizes synthetic utterance levels and adds the same continuous low-frequency and white noise to both versions. Each utterance is replayed at two onset offsets. The input arrives in 237-sample blocks to exercise buffering across 320-sample frames. The tests use the tuning clips, the earlier synthetic holdout, and four additional voices at 165 and 205 words per minute. These comparisons informed selection of Room and are no longer independent validation.
+
+| Result | More sensitive | Room |
+| --- | ---: | ---: |
+| Hey Sky | 34/48 | 36/48 |
+| Hey Skydive | 28/48 | 39/48 |
+| False activations on distractors | 21/288 | 18/288 |
+
+The shorter phrase regressed on the additional voices from 13/16 to 12/16. Clip counts do not estimate personal accuracy or false triggers per hour. Use `make tst` to regenerate the comparison. No user microphone audio is part of this test.
