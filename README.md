@@ -1,15 +1,30 @@
 # Skywake
 
-Say **Hey Sky** or **Hey Skydive** to start Skydive voice on your Mac. Wait until the Skydive microphone turns on, then ask your question. Both phrases are always available when armed.
+Say **“Hey Sky”** or **“Hey Skydive”** to start Skydive voice on your Mac. Both phrases work with the same local detector. Wait for the microphone indicator, then ask your question.
 
-Skywake is an unofficial menu bar app based on [casperamy/hey-skydive at 6ce9361](https://github.com/casperamy/hey-skydive/tree/6ce9361a7e0e9c09c44514cf65fb577a4a2b64ec). It targets Apple silicon, macOS 14.2 or later and English Skydive controls. This is an offline-tested development build. Live activation and power use still need validation.
+Skywake is an unofficial menu bar app for **Apple silicon, macOS 14.2 or newer and English Skydive controls**. For spoken answers, pair it with [Skyvoice](https://github.com/wjayesh/skyvoice). Each app works independently.
 
-## Get started
+## Install from source
 
-1. Set up Skydive in ChatGPT and leave ChatGPT running. Quit any other wake helper.
-2. With Apple Command Line Tools installed, run `./build.sh` to produce `.build/Skywake.app`. To install in your user Applications folder and open it, run `./build.sh --install` instead. Builds fetch [pinned dependencies](THIRD_PARTY.md) and are locally ad hoc signed. Rebuilding may require reauthorizing Accessibility.
-3. Choose **Enable Listening** and grant Skywake Microphone and Accessibility. The filled waveform indicates readiness. Use **Test Start Voice** on a non-sensitive desktop to check the handoff. This starts a real session.
-4. Say either phrase. After the conversation, tell Skydive to stop listening. Watch for the filled waveform before trying again. Open at Login is optional.
+Set up Skydive in ChatGPT, install Apple Command Line Tools and quit other wake helpers. Leave ChatGPT running.
+
+```sh
+git clone https://github.com/wjayesh/skywake.git
+cd skywake
+./build.sh --install
+```
+
+The installer downloads and verifies [pinned dependencies](THIRD_PARTY.md), signs the app locally and opens it from `~/Applications`. Run `./build.sh` without the flag to build in `.build` only.
+
+1. Open the waveform menu and choose **Enable Listening**. Allow **Microphone** and **Accessibility** when prompted. Rebuilding can require fresh approval.
+2. Wait for the filled waveform, say either wake phrase, then wait for Skydive’s microphone before speaking your request.
+3. Tell Skydive to stop listening when finished. The waveform returns when Skywake is ready again. **Open at Login** is optional.
+
+## If a wake phrase is missed
+
+Choose **Test Start Voice** on a non-sensitive desktop. This starts a real Skydive session. If it works, check your selected input and sensitivity. If it fails, check Accessibility access and confirm that you can start voice in Skydive itself.
+
+For a noisy desk, choose **Sensitivity → Room**. It filters low frequencies, boosts the remaining speech signal locally and waits for more evidence at the end of the phrase. The filled waveform means armed, the ellipsis means a start request is being checked, and the microphone means Skydive voice is already active.
 
 **Pause Listening** in the waveform menu stops the helper. It cannot end an active Skydive session. Stop Skydive separately. The two microphones can have different input settings. Pin a device to prevent automatic switching.
 
@@ -18,6 +33,8 @@ Skywake is an unofficial menu bar app based on [casperamy/hey-skydive at 6ce9361
 The helper processes short microphone buffers locally and keeps preferences on disk. Accessibility is a broad grant used to inspect Skydive controls and request voice once. Skywake does not require screen recording. Skydive handles audio after activation under its own permissions and data settings. Anyone nearby or a recording can cause a wake. Pause around sensitive conversations, including calls. There is no speaker authentication or automatic session timeout.
 
 ## How it works
+
+A single 3.3 million parameter Zipformer model runs through sherpa-onnx. The helper skips inference during quiet stretches and keeps a short buffer so the start of a word survives the sound check.
 
     Input → 20 ms sound check → quiet → skip model work
                       ↓ sound
@@ -34,3 +51,8 @@ The helper processes short microphone buffers locally and keeps preferences on d
 ## Verification
 
 Run `make chk` and `make tst` with Python 3 and the macOS voices in [render.sh](Tests/render.sh) and [holdout.sh](Tests/holdout.sh). Tests synthesize files in `.build` and never start the microphone or Skydive. See [measurements](docs/measurements.md), [design](docs/design.md), and [license](LICENSE).
+
+
+## Credits
+
+Based on [casperamy/hey-skydive at 6ce9361](https://github.com/casperamy/hey-skydive/tree/6ce9361a7e0e9c09c44514cf65fb577a4a2b64ec). See the [MIT license](LICENSE) and [third-party notices](THIRD_PARTY.md).
